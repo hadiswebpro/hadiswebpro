@@ -27,13 +27,20 @@ I enjoy learning by building real projects and improving my skills through pract
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
+### ✅ Learned
+
+- 🟦 TypeScript
+
 ### 📚 Currently Learning
 
-- ⚛️ React
-- 🟦 TypeScript
 - 🎨 Tailwind CSS
+- 🛡️ Web Security
 - 🟢 Node.js
 - 📂 Databases
+
+### 🔐 Web Security
+
+- [Web Security Labs](https://github.com/hadiswebpro/Web-Security-Labs) — Hands-on security labs and practice notes.
 
 ### 🚀 Featured Projects
 
